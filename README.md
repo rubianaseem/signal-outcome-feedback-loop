@@ -1,3 +1,5 @@
+This project now lives in [signal-to-action-router](https://github.com/rubianaseem/signal-to-action-router/tree/main/02-signal-outcome-feedback-loop). This repository is archived and kept for history.
+
 # signal-outcome-feedback-loop
 
 **Routed signals tell you what the rules guessed. Rep outcomes tell you what was true. This repo closes that loop without letting the loop teach itself its own mistakes.**
